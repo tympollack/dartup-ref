@@ -1,0 +1,19 @@
+# Go build artifacts
+bin/
+/referee
+/referee.exe
+
+# Test & coverage output
+coverage.out
+*.coverprofile
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# IDE & OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
